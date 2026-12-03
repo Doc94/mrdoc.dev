@@ -1899,12 +1899,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/devicon-plain@npm:^1.2.75":
-  version: 1.2.75
-  resolution: "@iconify-json/devicon-plain@npm:1.2.75"
+"@iconify-json/devicon-plain@npm:^1.2.78":
+  version: 1.2.78
+  resolution: "@iconify-json/devicon-plain@npm:1.2.78"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/99b6afe0b7b6c223003dd4092de6bf330a02965f402069d91fd16623ee2bcfc6215f4c74fc4fd5ce9bbc25f431bffdace085864096e1c46a72333ec537bb80f9
+  checksum: 10c0/c72e57f77c9a10273473cf58d86242acfb06afffa28c98173ca54bc61a17c90170b5376dfb1280ff5e748e29088175f22b18203870b102a29d56f8c44787c197
   languageName: node
   linkType: hard
 
@@ -1917,12 +1917,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/flag@npm:^1.2.15":
-  version: 1.2.15
-  resolution: "@iconify-json/flag@npm:1.2.15"
+"@iconify-json/flag@npm:^1.2.16":
+  version: 1.2.16
+  resolution: "@iconify-json/flag@npm:1.2.16"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/a63408d4974fd8c7c1df3bd171943d45bf9400b3636e393d8a07ddbfe3ddad3635effee7693eee2afad0aef570801349529a84eba5aa2d450801f60013ce2122
+  checksum: 10c0/b477c3dbb44a762fdabebfc56f92421cdf512004c203372b232993c63a0e56eb4703465da7e64446ad8f233ec8968e7dc81d90fb1050efcddac3ff28e5635f04
   languageName: node
   linkType: hard
 
@@ -1935,12 +1935,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/simple-icons@npm:^1.2.104":
-  version: 1.2.104
-  resolution: "@iconify-json/simple-icons@npm:1.2.104"
+"@iconify-json/simple-icons@npm:^1.2.105":
+  version: 1.2.105
+  resolution: "@iconify-json/simple-icons@npm:1.2.105"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/ed6f9c4cf3d3234c3e4872e7697c989b1daca2b141ffc1fb9b2a5e659b26ce4ebf57db349abb5087e0bc36daeb1beef644a402859e34e178be44b2c6e9291388
+  checksum: 10c0/f6ef31a6ad82d21c6b99d1c7df8f68480174532ddb2caf8ec19669602235b97bb84071844c0334c73aeb5732daeb5e1cd9a1f0b2b8b4bf5f90be15da9a81bc3b
   languageName: node
   linkType: hard
 
@@ -6658,11 +6658,11 @@ __metadata:
     "@fontsource-variable/montserrat": "npm:^5.3.0"
     "@fontsource/inter": "npm:^5.3.0"
     "@iconify-json/cib": "npm:^1.2.3"
-    "@iconify-json/devicon-plain": "npm:^1.2.75"
+    "@iconify-json/devicon-plain": "npm:^1.2.78"
     "@iconify-json/fa6-brands": "npm:^1.2.6"
-    "@iconify-json/flag": "npm:^1.2.15"
+    "@iconify-json/flag": "npm:^1.2.16"
     "@iconify-json/mdi": "npm:^1.2.3"
-    "@iconify-json/simple-icons": "npm:^1.2.104"
+    "@iconify-json/simple-icons": "npm:^1.2.105"
     "@octokit/core": "npm:^7.0.8"
     "@playform/build": "npm:^0.3.6"
     "@resvg/resvg-js": "npm:^2.6.2"
