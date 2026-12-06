@@ -6677,7 +6677,7 @@ __metadata:
     astro-icon: "npm:^1.2.0"
     eslint: "npm:^10.16.0"
     eslint-plugin-astro: "npm:^3.2.3"
-    preact: "npm:^11.2.0"
+    preact: "npm:^11.3.0"
     prettier-plugin-astro: "npm:^1.1.2"
     satori: "npm:^0.64.3"
     satori-html: "npm:^0.3.2"
@@ -12890,15 +12890,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"preact@npm:^11.2.0":
-  version: 11.2.0
-  resolution: "preact@npm:11.2.0"
+"preact@npm:^11.3.0":
+  version: 11.3.0
+  resolution: "preact@npm:11.3.0"
   peerDependencies:
     preact-render-to-string: ">=6.7.0"
   peerDependenciesMeta:
     preact-render-to-string:
       optional: true
-  checksum: 10c0/fe41726420bd65227eae2c8ca134d2933fe20a072a811fad36d49ccdff033dcbd76faa5f7215c2ca2d00d35cc0186231d2350e59309d1ccb7e1a56799f3e81e9
+  checksum: 10c0/f10f6bdfa3323a10600567eb136927a3f21257b25dac32b37ba4f41d0d60eb7df862581b344ca49b542db31786c677bcd1aadaaaed63238fbd2c83886821e4a0
   languageName: node
   linkType: hard
 
