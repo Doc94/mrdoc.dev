@@ -1899,12 +1899,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/devicon-plain@npm:^1.2.78":
-  version: 1.2.78
-  resolution: "@iconify-json/devicon-plain@npm:1.2.78"
+"@iconify-json/devicon-plain@npm:^1.2.79":
+  version: 1.2.79
+  resolution: "@iconify-json/devicon-plain@npm:1.2.79"
   dependencies:
     "@iconify/types": "npm:*"
-  checksum: 10c0/c72e57f77c9a10273473cf58d86242acfb06afffa28c98173ca54bc61a17c90170b5376dfb1280ff5e748e29088175f22b18203870b102a29d56f8c44787c197
+  checksum: 10c0/482680db429d03413a8677113ab3bc1f9647ee858ac5b5946bb52c2d3c7caa3667f0a9e552c41b0258a8924ad3a94357c71c3656f5357603d096c974b0864927
   languageName: node
   linkType: hard
 
@@ -6658,7 +6658,7 @@ __metadata:
     "@fontsource-variable/montserrat": "npm:^5.3.0"
     "@fontsource/inter": "npm:^5.3.0"
     "@iconify-json/cib": "npm:^1.2.3"
-    "@iconify-json/devicon-plain": "npm:^1.2.78"
+    "@iconify-json/devicon-plain": "npm:^1.2.79"
     "@iconify-json/fa6-brands": "npm:^1.2.6"
     "@iconify-json/flag": "npm:^1.2.16"
     "@iconify-json/mdi": "npm:^1.2.3"
